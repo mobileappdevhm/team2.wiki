@@ -10,4 +10,4 @@ Seeing as the backend connection isn't finished yet, we resorted to using a mock
 
 ## Data Model
 Below is our current implementation of our Data Model. Please keep in mind that it is nowhere near finished and shouldn't be seen as final.
-![](https://drive.google.com/file/d/1ZeAfYpK58rwpqTQ2kTBVrQYe1PikGGBR/preview)
+![Data Model](https://i.imgur.com/1Nb5CPH.png)
