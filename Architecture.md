@@ -1,7 +1,7 @@
 # Architecture
 _We adhere as strictly as possible to the Architecture guidelines lined out on the master repository._
 
-## Constraints
+## Current Implementation
 Seeing as the backend connection isn't finished yet, we resorted to using a mock service, that provides sample data if requested. We realised this concept as a factory, so that we can easily swap out our data source, when the api is finalized.
 
  _team2/lib/connect/dataprovider/data.dart_  is our implementation of the factory class. This class exposes all methods needed to get sample data.
