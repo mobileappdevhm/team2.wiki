@@ -1,1 +1,10 @@
 Welcome to Team 2's approach to the CiE App.
+
+***
+## Table of Contents
+* Architecture
+https://github.com/mobileappdevhm/team2/wiki/Architecture
+  * Architecture Implementations
+https://github.com/mobileappdevhm/team2/wiki/Architecture#current-implementation
+  * Data Model
+https://github.com/mobileappdevhm/team2/wiki/Architecture#data-model
