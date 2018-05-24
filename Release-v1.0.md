@@ -1,7 +1,13 @@
 # Features:
 * ["Background Work"](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#background-work)
-* [Features Completed]()
-    * [Timetable](https://github.com/mobileappdevhm/team2/wiki/Timtable---View)
+* [Features Completed](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#completed-features)
+    * [Homepage](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#homepage)
+    * [Course Overview](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#timetable)
+    * [Timetable](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#timetable)
+    * [Maps](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#maps)
+    * [Favorites](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#favorites)
+    * [Mock Data](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#mock-data-provider)
+    * [Loading Animation](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#loading-animation-)
 * [Issues/Difficulties]()
 
 ## Background Work
@@ -40,3 +46,5 @@ On this view he can see all the essential inforamtion about the course. In the n
 Seeing as we need data to test some features, we decided to implement a data provider that can provide data for every object that we currently use in our app.
 
 ### Loading Animation ;)
+
+## Issues / Difficulties
