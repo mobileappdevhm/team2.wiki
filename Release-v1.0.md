@@ -67,3 +67,6 @@ We have taken a deep look down to user experience and decided that it would maxi
 </p>
 
 ## Issues / Difficulties
+* No tests for Widgets that use `.then`(?) - Sadly, we couldn't test a large part of our app, as it uses Futures to represent potentially waiting for downloaded data. Apparently flutter has some problems in testing these widgets. We have opened an issue on the official flutter github for this.
+* Calling setState() when the widget isn't drawn anymore - this can happen when using the already mentioned futures. It causes some ugly errors and potential leakage. Fix: use `if (mounted)` before calling `setState()`
+* Dartfmt - Many of our pull requests failed because of the required dartfmt formatting - this however has improved readability drastically
