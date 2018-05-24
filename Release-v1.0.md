@@ -1,21 +1,22 @@
 # Features:
-* ["Background Work"](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#background-work)
-* [Features Completed](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#completed-features)
-    * [Homepage](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#homepage)
-    * [Course Overview](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#timetable)
-    * [Timetable](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#timetable)
-    * [Maps](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#maps)
-    * [Favorites](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#favorites)
-    * [Mock Data](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#mock-data-provider)
-    * [Loading Animation](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#loading-animation-)
-* [Issues/Difficulties](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#issues--difficulties)
-
-## Background Work
-Setting up and getting used to github and working in a team can be pretty time consuming - However, we believe that we ended up with a good workflow, that respects multiple important aspects. 
-Our personal highlights are:
-* **Protected branches** - Protected branches ensure that no changes are pushed directly to the master or sprint branches that could break them. Instead we use feature branches that are merged in the sprint branch, including every commit having to pass the travis build which ensures code quality
-* **Travis** - Our build script is quite advanced in that it uses multiple build stages and multiple jobs
-* **Automatic format check** - Our travis script checks if files are formatted correctly according to dartfmt and if filenames meet dart conventions
+* [Code Quality](#code-quality)
+* [Features Completed](#completed-features)
+    * [Homepage](#homepage)
+    * [Course Overview](#timetable)
+    * [Timetable](#timetable)
+    * [Maps](#maps)
+    * [Favorites](#favorites)
+    * [Mock Data](#mock-data-provider)
+    * [Loading Animation](#loading-animation-)
+* [Issues/Difficulties](#issues--difficulties)
+## Code Quality
+How do we ensure code quality?
+- protected master and sprint branches - instead we're using **feature branches**
+- **two man rule** for merging feature branches into sprint branches
+- dartlang style guidelines for formatting - enforcing readable code by using **dartfmt**
+- dartlang style guidelines for filenames - enforcing lowercase_with_underscores by using _homemade_ **bash script**
+- static code analysis - avoiding errors by enforcing **flutter analyze**
+- unit tests - enforcing **flutter test**
 
 ## Completed Features
 
@@ -67,6 +68,17 @@ We have taken a deep look down to user experience and decided that it would maxi
 </p>
 
 ## Issues / Difficulties
+* No information regarding timetable / location / credit points (neither ECTS nor US) in CIEApp Wiki
 * No tests for Widgets that use `.then`(?) - Sadly, we couldn't test a large part of our app, as it uses Futures to represent potentially waiting for downloaded data. Apparently flutter has some problems in testing these widgets. We have opened an issue on the official flutter github for this.
 * Calling setState() when the widget isn't drawn anymore - this can happen when using the already mentioned futures. It causes some ugly errors and potential leakage. Fix: use `if (mounted)` before calling `setState()`
 * Dartfmt - Many of our pull requests failed because of the required dartfmt formatting - this however has improved readability drastically
+
+## Goals for next sprints
+- Graphical refinement (eg. details page and timetable)
+- Search / Filter
+- Settings
+- external apps (Calendar / Maps)
+- Using a real API 
+- signing up for courses
+- view accumulated credit points
+- deciding upon drawer vs buttonnavigationbar
