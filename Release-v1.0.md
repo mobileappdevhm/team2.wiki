@@ -60,4 +60,9 @@ Seeing as we need data to test some features, we decided to implement a data pro
 
 ### Loading Animation ;)
 
+We have taken a deep look down to user experience and decided that it would maximize user satisfaction by adding this loading animation:
+<p align="center">
+<img src="https://github.com/mobileappdevhm/team2/blob/sprint1/res/anim_cow.gif"/>
+</p>
+
 ## Issues / Difficulties
