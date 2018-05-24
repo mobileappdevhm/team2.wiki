@@ -82,3 +82,4 @@ We have taken a deep look down to user experience and decided that it would maxi
 - signing up for courses
 - view accumulated credit points
 - deciding upon drawer vs buttonnavigationbar
+- praising the cow
