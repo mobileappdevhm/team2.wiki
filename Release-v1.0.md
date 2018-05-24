@@ -33,4 +33,7 @@ On this view he can see all the essential inforamtion about the course. In the n
 
 ### Favorites
 
+### Mock Data Provider
+Seeing as we need data to test some features, we decided to implement a data provider that can provide data for every object that we currently use in our app.
+
 ### Loading Animation ;)
