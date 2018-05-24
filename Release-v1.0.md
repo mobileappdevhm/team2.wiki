@@ -21,12 +21,11 @@ Our personal highlights are:
 
 ### Homepage
 We agreed to try out multiple styles of a homepage, one using the Bottom Navigation Bar and one using a Drawer Menu. We will decide on which style to use in the end on a later date.
-
-_insert image 1 here_ ![Drawer Home](https://i.imgur.com/aAqm49ol.jpg)
+![Drawer Home](https://i.imgur.com/aAqm49ol.jpg)
 
 ### Course Overview
 We implemented a color-coded, scrollable overview of courses.
-_insert image here_
+![Course Overview](https://i.imgur.com/7Ccr9wul.jpg)
 
 Course details are also visible
 
@@ -39,6 +38,7 @@ On this view he can see all the essential inforamtion about the course. In the n
 ![PhoneScreen](https://github.com/mobileappdevhm/team2/blob/Wiki/Timtable.PNG)
 
 ### Maps
+![Maps Overview](https://i.imgur.com/wpmoYdxl.jpg)![Maps Detail](https://i.imgur.com/4t2kILrl.jpg)
 
 ### Favorites
 
