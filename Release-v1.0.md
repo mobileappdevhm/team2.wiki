@@ -54,6 +54,7 @@ On this view he can see all the essential inforamtion about the course. In the n
 </p>
 
 ### Favorites
+Heart icons in each course entry of the list allow the user to save the course as a favorite. They can then go to the favorites section to see a list of their saved courses at any time. 
 
 ### Mock Data Provider
 Seeing as we need data to test some features, we decided to implement a data provider that can provide data for every object that we currently use in our app.
