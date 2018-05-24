@@ -5,5 +5,5 @@ Welcome to Team 2's approach to the CiE App.
 * [Architecture](https://github.com/mobileappdevhm/team2/wiki/Architecture)
   * [Architecture Implementations](https://github.com/mobileappdevhm/team2/wiki/Architecture#current-implementation)
   * [Data Model](https://github.com/mobileappdevhm/team2/wiki/Architecture#data-model)
-  * [Release v1.0](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0)
+* [Release v1.0](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0)
 
