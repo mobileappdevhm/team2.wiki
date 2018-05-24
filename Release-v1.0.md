@@ -1,5 +1,5 @@
 # Features:
-* ["Background Work"](https://github.com/mobileappdevhm/team2/wiki/Timtable---View)
+* ["Background Work"](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#background-work)
 * [Features Completed]()
     * [Timetable](https://github.com/mobileappdevhm/team2/wiki/Timtable---View)
 * [Issues/Difficulties]()
