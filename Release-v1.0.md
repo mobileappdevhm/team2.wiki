@@ -8,7 +8,7 @@
     * [Favorites](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#favorites)
     * [Mock Data](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#mock-data-provider)
     * [Loading Animation](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#loading-animation-)
-* [Issues/Difficulties]()
+* [Issues/Difficulties](https://github.com/mobileappdevhm/team2/wiki/Release-v1.0#issues--difficulties)
 
 ## Background Work
 Setting up and getting used to github and working in a team can be pretty time consuming - However, we believe that we ended up with a good workflow, that respects multiple important aspects. 
