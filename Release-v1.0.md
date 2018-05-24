@@ -15,6 +15,7 @@ Our personal highlights are:
 
 ### Homepage
 We agreed to try out multiple styles of a homepage, one using the Bottom Navigation Bar and one using a Drawer Menu. We will decide on which style to use in the end on a later date.
+
 _insert image 1 here_ ![Drawer Home](https://i.imgur.com/aAqm49ol.jpg)
 
 ### Course Overview
@@ -22,11 +23,13 @@ We implemented a color-coded, scrollable overview of courses.
 _insert image here_
 
 Course details are also visible
+
 ![Course Details](https://i.imgur.com/VKeiYgkl.jpg)
 
 ### Timetable
 The Timtable view allows the user to which courses he has today and which he has the follwoing week(next 7 days).
 On this view he can see all the essential inforamtion about the course. In the next sprint a plausability check(are your courses to close to each other) and a redirect to the main course page if the timtable entry is tabbed will be added.
+
 ![PhoneScreen](https://github.com/mobileappdevhm/team2/blob/Wiki/Timtable.PNG)
 
 ### Maps
