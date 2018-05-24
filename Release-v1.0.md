@@ -1,6 +1,8 @@
 # Features:
-* [Timetable](https://github.com/mobileappdevhm/team2/wiki/Timtable---View)
 * ["Background Work"](https://github.com/mobileappdevhm/team2/wiki/Timtable---View)
+* [Features Completed]()
+    * [Timetable](https://github.com/mobileappdevhm/team2/wiki/Timtable---View)
+* [Issues/Difficulties]()
 
 ## Background Work
 Setting up and getting used to github and working in a team can be pretty time consuming - However, we believe that we ended up with a good workflow, that respects multiple important aspects. 
