@@ -1,0 +1,2 @@
+The Timtable view allows the user to what courses he has today and which he has the next week(next 7 days).
+On this view he can see all the essential inforamtion about the course. In the next sprint a plausability check(are your courses to close to each other) and a redirect to the main course page if the timtable entry is tabbed will be added.
