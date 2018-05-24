@@ -10,3 +10,27 @@ Our personal highlights are:
 * **Protected branches** - Protected branches ensure that no changes are pushed directly to the master or sprint branches that could break them. Instead we use feature branches that are merged in the sprint branch, including every commit having to pass the travis build which ensures code quality
 * **Travis** - Our build script is quite advanced in that it uses multiple build stages and multiple jobs
 * **Automatic format check** - Our travis script checks if files are formatted correctly according to dartfmt and if filenames meet dart conventions
+
+## Completed Features
+
+### Homepage
+We agreed to try out multiple styles of a homepage, one using the Bottom Navigation Bar and one using a Drawer Menu. We will decide on which style to use in the end on a later date.
+_insert image 1 here_ _insert image 2 here_
+
+### Course Overview
+We implemented a color-coded, scrollable overview of courses.
+_insert image here_
+
+Course details are also visible
+_insert image here_
+
+### Timetable
+The Timtable view allows the user to which courses he has today and which he has the follwoing week(next 7 days).
+On this view he can see all the essential inforamtion about the course. In the next sprint a plausability check(are your courses to close to each other) and a redirect to the main course page if the timtable entry is tabbed will be added.
+![PhoneScreen](https://github.com/mobileappdevhm/team2/blob/Wiki/Timtable.PNG)
+
+### Maps
+
+### Favorites
+
+### Loading Animation ;)
