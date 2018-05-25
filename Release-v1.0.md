@@ -71,8 +71,6 @@ We have taken a deep look down to user experience and decided that it would maxi
 <img src="https://github.com/mobileappdevhm/team2/blob/sprint1/res/anim_cow.gif"/>
 </p>
 
-# UDDERLY INCREDIBLE COW
-
 ## Issues / Difficulties
 * No information regarding timetable / location / credit points (neither ECTS nor US) in CIEApp Wiki
 * No tests for Widgets that use `.then`(?) - Sadly, we couldn't test a large part of our app, as it uses Futures to represent potentially waiting for downloaded data. Apparently flutter has some problems in testing these widgets. We have opened an issue on the official flutter github for this.
