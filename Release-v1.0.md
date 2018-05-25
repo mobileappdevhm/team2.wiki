@@ -1,3 +1,6 @@
+<p align="center">
+<img src="https://github.com/mobileappdevhm/team2/blob/BullshitPingu-patch-1/res/sprint1.png"/>
+</p>
 # Features:
 * [Code Quality](#code-quality)
 * [Features Completed](#completed-features)
