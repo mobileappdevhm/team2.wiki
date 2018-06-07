@@ -1,1 +1,25 @@
-a
+# Features
+* Code Quality
+* Features
+   - Settings Page
+   - Local SQL Backend
+   - Data Model Overhaul
+   - Firebase Messaging
+* Bugs, Bugs, Bugs...
+* Management Server
+* Issues/Difficulties
+## Code Quality
+Coverage is now tested with coveralls. We ensure new tests are being written by having made an improvement in coverage a requirement to merge.
+## Features
+### Settings Page
+
+### Local SQL Backend
+We implemented a local SQLite Backend to alleviate the need to constantly pull data from the website. This speeds up the app and saves traffic. Our data model is now optimized to be more adapted to database storage.
+### Data Model Overhaul
+As mentioned, we overhauled our Datamodel to avoid using Futures in Widgets (to make them testable). Also, we tried to improve the data model so that we can more easily store it in the local SQLite database. At the same time, we adapted it to the data model we use in our API.
+### Firebase Message
+Demonstration
+## Bugs, Bugs, Bugs...
+We discovered some more bugs, i.e. when trying to test with the path_provider libary, as well as a travis bug.
+## Issues/Difficulties
+Once again, one of our issues were the bugs we discovered that changed the things we had/wanted to do. We had some minor communication issues where issues on the github weren't explained in great enough detail. Minor issues arose because we had to modify the data model on the fly, which would break all tests on pull requests.
