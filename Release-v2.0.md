@@ -9,6 +9,7 @@
    - [Management Server](https://github.com/mobileappdevhm/cie-server-team-2/wiki/Sprint-2---Review)
 * Bugs, Bugs, Bugs...
 * Issues/Difficulties
+* [Download](https://github.com/mobileappdevhm/team2/releases/tag/v2.0)
 ## Code Quality
 Coverage is now tested with coveralls. We ensure new tests are being written by having made an improvement in coverage a requirement to merge.
 ## Features
