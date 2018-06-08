@@ -2,6 +2,7 @@
 * Code Quality
 * Features
    - Settings Page
+   - CIE Tracking Page
    - Local SQL Backend
    - Data Model Overhaul
    - Firebase Messaging
