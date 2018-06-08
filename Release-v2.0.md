@@ -1,6 +1,3 @@
-# Courses in English Server
-[See here!](https://github.com/mobileappdevhm/cie-server-team-2/wiki/Sprint-2---Review)
-
 # Features
 * Code Quality
 * Features
@@ -9,7 +6,7 @@
    - Data Model Overhaul
    - Firebase Messaging
 * Bugs, Bugs, Bugs...
-* Management Server
+* [Management Server](https://github.com/mobileappdevhm/cie-server-team-2/wiki/Sprint-2---Review)
 * Issues/Difficulties
 ## Code Quality
 Coverage is now tested with coveralls. We ensure new tests are being written by having made an improvement in coverage a requirement to merge.
