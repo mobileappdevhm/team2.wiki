@@ -5,8 +5,8 @@
    - Local SQL Backend
    - Data Model Overhaul
    - Firebase Messaging
+   - [Management Server](https://github.com/mobileappdevhm/cie-server-team-2/wiki/Sprint-2---Review)
 * Bugs, Bugs, Bugs...
-* [Management Server](https://github.com/mobileappdevhm/cie-server-team-2/wiki/Sprint-2---Review)
 * Issues/Difficulties
 ## Code Quality
 Coverage is now tested with coveralls. We ensure new tests are being written by having made an improvement in coverage a requirement to merge.
