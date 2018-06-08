@@ -13,6 +13,8 @@ Coverage is now tested with coveralls. We ensure new tests are being written by 
 ## Features
 ### Settings Page
 One of the last open features we still had to implement was the settings and profile page. We adressed both of these issues in this sprint and implemented this.
+### CIE Tracking Page
+We also added full functionality and views to allow CIE course tracking for past courses. Using the Local SQL database we allow users to store and record past CIE courses and show progress towards the certificate.
 ### Local SQL Backend
 We implemented a local SQLite Backend to alleviate the need to constantly pull data from the website. This speeds up the app and saves traffic. Our data model is now optimized to be more adapted to database storage.
 ### Data Model Overhaul
