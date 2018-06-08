@@ -18,7 +18,7 @@ We implemented a local SQLite Backend to alleviate the need to constantly pull d
 ### Data Model Overhaul
 As mentioned, we overhauled our Datamodel to avoid using Futures in Widgets (to make them testable). Also, we tried to improve the data model so that we can more easily store it in the local SQLite database. At the same time, we adapted it to the data model we use in our API.
 ### Firebase Message
-Demonstration
+To facilitate notifications about e.g. course scedule changes, we decided to implement Firebase Messaging. Notifications are - right now - manually deployed from the Management Server, there is however the option to do this automatically.
 ## Bugs, Bugs, Bugs...
 We discovered some more bugs, i.e. when trying to test with the path_provider libary, as well as a travis bug.
 ## Issues/Difficulties
