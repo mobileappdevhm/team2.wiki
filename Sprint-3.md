@@ -16,7 +16,7 @@ To improve test coverage and add further improvements to abstraction, we added a
 ### About and GDPR
 To be GDPR compliant, we added the opportunity to show all open source licenses we used and to see our GDPR policy in the app itself.
 ### Timetable Rework
-We made the Course overview and Timetable page more visually consistent my using cards in both screens.
+We made the Course overview and Timetable page more visually consistent my using cards in both screens. We have the opportunity to display custom courses.
 ### Firebase Analytics
 We added Firebase Analytics to the App. This ensures that we can tell which features are being used by the users and which screens are the most important. This is opt-out.
 ## Issues/Difficulties
